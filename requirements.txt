@@ -1,0 +1,16 @@
+fastapi[all]
+pydantic
+pydantic[email]
+uvicorn
+jinja2
+pydantic_settings
+aiosqlite
+asyncpg
+alembic
+SQLAlchemy
+bcrypt
+passlib[bcrypt]
+python-jose
+loguru
+aiofiles
+redis

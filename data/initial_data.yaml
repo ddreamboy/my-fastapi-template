@@ -1,0 +1,23 @@
+# Системные роли пользователей
+roles:
+  - id: 1
+    name: user
+    description: Пользователь
+  - id: 2
+    name: moderator
+    description: Модератор
+  - id: 3
+    name: admin
+    description: Администратор
+  - id: 4
+    name: superadmin
+    description: Супер-администратор (полный доступ)
+
+# Пользователь по умолчанию (для первого запуска/тестирования)
+default_admin_user:
+  email: admin@example.com
+  phone_number: "+79990000001"
+  password: "password123"
+  first_name: "Super"
+  last_name: "Admin"
+  role_id: 4
